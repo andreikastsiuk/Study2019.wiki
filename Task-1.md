@@ -25,8 +25,8 @@ Improvements:
 1) Add possibility to choose language: EN, RU
 2) Please, implement your own sort algorithm. (read about Bubble sort, pretty simple solution)
 3) The programm must have three steps:
- - Select language;
- - Enter values (for instance, enter 23 and push "Enter" button on keyboard, then enter 56 and push "Enter" button, etc);
- - After step 2 the programm should always ask an user either to continue enter values or display result.
+    * Select language;
+    * Enter values (for instance, enter 23 and push "Enter" button on keyboard, then enter 56 and push "Enter" button, etc);
+    * After step 2 the programm should always ask an user either to continue enter values or display result.
 4) Sort algorithm have to be implemented in a separate function
 5) Add a single function that will display the result. 
